@@ -1,4 +1,4 @@
-# IT342-Bebita-LostandFoundPortal
+# Campus Lost & Found Portal
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat&logo=vercel)](https://lost-and-found-portal-pearl.vercel.app/login)
 [![Backend](https://img.shields.io/badge/Backend-Spring%20Boot%203.5%20%7C%20Java%2017-6DB33F?style=flat&logo=springboot&logoColor=white)](#tech-stack)
